@@ -2,6 +2,11 @@
 #include <stdbool.h>
 
 int main() {
+    char ch;
+    scanf(" %c", &ch);
+    if(ch == 'X'){
+        
+    }
     while(true){
         int menuChoice;
         printf("1. Skriv ut hej\n");
