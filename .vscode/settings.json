@@ -5,5 +5,9 @@
             "binaryPath": "c:\\Users\\stefa\\source\\cdemo1001\\main.exe",
             "binaryArgs": []
         }
-    ]
+    ],
+    "files.associations": {
+        "stdbool.h": "c",
+        "stdio.h": "c"
+    }
 }
